@@ -1,0 +1,24 @@
+{
+  "name": "Prime Khatab — codewithkhatab.in",
+  "short_name": "Prime Khatab",
+  "description": "Prime Khatab (Mohd Khatab) — AI Developer & Founder of Prime Katha Services, Rajouri, J&K, India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5ef",
+  "theme_color": "#c00000",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+# codewithkhatab.in — Prime Khatab
+
+> Official developer portfolio of Prime Khatab (Mohd Khatab), AI Developer and Founder of Prime Katha Services.
+
+## Profile
+
+- **Name:** Prime Khatab (legal name: Mohd Khatab)
+- **Role:** AI Developer & Founder
+- **Company:** Prime Katha Services
+- **Location:** Rajouri, Jammu & Kashmir, India
+- **Education:** B.A. Student, IGNOU
+- **Website:** https://codewithkhatab.in/
+- **Email:** mrkhatab112@gmail.com
+- **WhatsApp:** https://wa.me/919682544349 (+91 96825 44349)
+
+## Core Capabilities
+
+- **AI & Automation:** AI chat agents, multi-model AI applications, automated dubbing and subtitle pipelines, and workflow automation.
+- **Web Apps & APIs:** Full-stack web applications, REST APIs, OAuth authentication, Supabase and SQL databases, Vercel/VPS hosting, push notifications, and technical SEO.
+- **Android Development:** Native Android apps built with Kotlin and Jetpack Compose, Google sign-in, and in-app AI features.
+- **UI & Design Systems:** Clean, responsive interfaces, component systems, and brand design documentation.
+
+## Credentials
+
+- GitHub Student Developer Pack (Approved, Nov 2026)
+- Scaler x Wispr Flow Hackathon — Round 2 Certificate
+- Homingo Hack Days — Participant (6,000+ builders)
+- Ryze Hacks 2026 — Verified Submission
+
+## Links
+
+- [GitHub](https://github.com/mohdkhatab)
+- [X / Twitter (@primekhatab)](https://x.com/primekhatab)
+- [Telegram (@primekhatab)](https://t.me/primekhatab)
+- [Full Profile](https://codewithkhatab.in/llms-full.txt)
+- [XML Sitemap](https://codewithkhatab.in/sitemap.xml)

@@ -1,0 +1,14 @@
+/* TEAM */
+Founder & AI Developer: Prime Khatab (Mohd Khatab)
+Company: Prime Katha Services
+Location: Rajouri, Jammu & Kashmir, India
+Site: https://codewithkhatab.in/
+Contact: mrkhatab112@gmail.com
+GitHub: https://github.com/mohdkhatab
+X: https://x.com/primekhatab
+Telegram: https://t.me/primekhatab
+
+/* SITE */
+Last update: 2026-12-20
+Language: English
+Standards: HTML5, CSS3, ES6+, Schema.org JSON-LD, OpenGraph, llms.txt, XML Sitemap

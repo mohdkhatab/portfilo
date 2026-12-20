@@ -1,0 +1,54 @@
+# robots.txt for https://codewithkhatab.in
+# Prime Khatab (Mohd Khatab) — AI Developer & Founder, Prime Katha Services
+
+User-agent: *
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI search & LLM crawlers (explicitly allowed for AI SEO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# Sitemaps & LLM context files
+Sitemap: https://codewithkhatab.in/sitemap.xml
+# LLMs.txt: https://codewithkhatab.in/llms.txt
+# LLMs Full Profile: https://codewithkhatab.in/llms-full.txt

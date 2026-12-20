@@ -1,0 +1,58 @@
+# codewithkhatab.in — Prime Khatab (Full Developer Profile)
+
+> Machine-readable developer profile of Prime Khatab (Mohd Khatab), AI Developer and Founder of Prime Katha Services. Last updated: 20 December 2026.
+
+## Overview
+
+Prime Khatab (legal name: Mohd Khatab) is an AI Developer and Founder of Prime Katha Services, based in Rajouri, Jammu & Kashmir, India. He designs and builds AI tools, full-stack web applications, native Android apps, and workflow automations from architecture to live deployment.
+
+## Identity & Contact
+
+- Name: Prime Khatab
+- Legal Name: Mohd Khatab
+- Role: AI Developer & Founder
+- Company: Prime Katha Services
+- Location: Rajouri, Jammu & Kashmir, India
+- Education: B.A. Student, Indira Gandhi National Open University (IGNOU)
+- Website: https://codewithkhatab.in/
+- Email: mrkhatab112@gmail.com
+- WhatsApp: https://wa.me/919682544349 (+91 96825 44349)
+- GitHub: https://github.com/mohdkhatab
+- X / Twitter: https://x.com/primekhatab
+- Telegram: https://t.me/primekhatab
+
+## Core Capabilities
+
+### 01. AI & Automation
+AI chat agents, multi-model AI applications, automated dubbing and subtitle pipelines, and custom workflow automation.
+
+### 02. Web Apps & APIs
+Full-stack websites and dashboards, REST APIs, OAuth authentication (Google, Email, GitHub), Supabase/PostgreSQL/MySQL databases, Vercel and self-managed VPS deployments, push notifications, and technical SEO.
+
+### 03. Android Development
+Native Android applications using Kotlin and Jetpack Compose, cross-platform apps with Flutter, Google sign-in, and in-app AI features.
+
+### 04. UI & Design Systems
+Responsive interfaces, reusable component systems, glassmorphic UI effects, and structured design documentation.
+
+## Technology Toolkit
+
+- Languages: JavaScript, TypeScript, Python, PHP, Java, Kotlin, Dart, Swift, C, C++, C#, Go, Rust, Ruby, R, Scala, Lua, Perl, Elixir, Bash, SQL
+- Web Foundations: HTML5, CSS3, Sass
+- Frameworks: Flutter, React, React Native, Next.js, Vue.js, Angular, Svelte, Laravel, Django, FastAPI, Spring Boot, .NET, Express.js
+- Databases: MySQL, PostgreSQL, MongoDB, SQLite, Redis, Firebase, Supabase
+- Runtime & Dev Tools: Node.js, Git, GitHub, Docker, Vercel, VPS
+
+## AI Coding Workflow
+
+- Codex (OpenAI) — implementation, debugging, and development tasks
+- Claude Code (Anthropic) — codebase understanding and terminal-based feature building
+- OpenCode (Open Source) — open-source coding companion
+- GitHub — version control and open-source repositories
+
+## Credentials & Hackathons
+
+- GitHub Student Developer Pack — Approved (Nov 2026)
+- Scaler x Wispr Flow — Round 2 participation certificate
+- Homingo Hack Days — Participant (6,000+ builders)
+- Ryze Hacks 2026 — Verified submission
